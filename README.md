@@ -44,3 +44,14 @@ Open `http://localhost:8000`.
 - The readiness score, evidence checks, checklist, and version comparison are rule-based features; review all AI-generated output before relying on it.
 - The free Render service may sleep while idle, so its first request after inactivity can take longer.
 - `DAILY_LIMIT` is a simple in-process demo safeguard, not production-grade abuse protection. For a larger public launch, add persistent per-user rate limiting and authentication.
+## 🚀 Live Demo
+Try BRIEFREADY online:
+https://briefready-dkze.onrender.com/
+## Technology Stack
+- Python
+- FastAPI
+- HTML, CSS and JavaScript
+- Anthropic API
+## Team TITAN
+Team Leader: RITHISHVARAN M
+Event: Meet & Hack by We Code Coders
